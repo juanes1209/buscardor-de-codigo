@@ -10,7 +10,7 @@ import java.util.Scanner;
 /**
  * este es la case donde se muestra o imprimen los los MENUS u OPCIONES del proyecto.
  * @author jcvel
- * @version 0.0.9
+ * @version 0.0.8-2
  */
 public class Maintaskcollector {
 
@@ -22,7 +22,8 @@ public class Maintaskcollector {
         // TODO code application logic here
         
         //VARIABLES
-        String opciones=" ";//variable del switch.
+        String menu="";//variable del switch inicial.
+        String opciones=" ";//variable del switch para opciones.
         int subopciones=0;
         
         //INSTANCIAS
@@ -64,38 +65,34 @@ public class Maintaskcollector {
                                    si esta incompleto...
                                    a donde pertenece...
                                    """);*/
-                System.out.println("submenu para VERIFICAR:");
-                System.out.println("si existe archivo...");
-                switch(subopciones){
-                    case 1:
-                        System.out.println("menu para la subopcion 1:");
+                System.out.println("menu de la opc3:");
+                System.out.println("opc1\n"+"opc2\n"+"opc3\n");
+                opciones = entrada.next();
+                switch(opciones){
+                    case "subopc1":
+                        System.out.println("esta es la opc1");
+                        System.out.println("menu de la subopc1");
+                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
+                        break;
+                    case "subopc2":
+                        System.out.println("esta es la opc2");
+                        System.out.println("menu de la subopc2");
+                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
+                        break;
+                    case "subopc3":
+                        System.out.println("esta es la opc3");
+                        System.out.println("menu de la subopc3");
+                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
                         break;
                     default:
-                        System.out.println("opcion no encontrada.");
-                        break;
-                }
-                System.out.println("esta incompleto codiggo de archivo");
-                switch(subopciones){
-                    case 1:
-                        System.out.println("menu para la subopcion 2:");
-                        break;
-                    default:
-                        System.out.println("opcion no encontrada.");
-                        break;
-                }
-                System.out.println("a donde pertenece archivo o carpeta");
-                switch(subopciones){
-                    case 1:
-                        System.out.println("menu para la subopcion 3:");
-                        break;
-                    default:
-                        System.out.println("opcion no encontrada.");
+                        System.out.println("opcion no valida");
                         break;
                 }
                 break;    
             case "opc4":
                 System.out.println("menu de la opc4:");
                 System.out.println("opc1\n"+"opc2\n"+"opc3\n");
+                opciones = entrada.next();
                 switch(opciones){
                     case "subopc1":
                         System.out.println("esta es la opc1");
@@ -105,10 +102,13 @@ public class Maintaskcollector {
                         break;
                     case "subopc3":
                         System.out.println("esta es la opc3");
+                        System.out.println("menu de la subopc3");
+                        System.out.println("subopc1\n"+"subopc2\n");
                         break;
                     default:
                         System.out.println("opcion no valida");
                         break;
+                        
                 }
                 
                 break;    
