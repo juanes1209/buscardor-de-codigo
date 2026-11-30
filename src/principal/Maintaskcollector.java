@@ -17,13 +17,15 @@ public class Maintaskcollector {
     /**Maintaskcollector
      * @param args the command line arguments
      */
-     
+    
     public static void main(String[] args) {
         // TODO code application logic here
         
         //VARIABLES
         String opciones=" ";//variable del switch.
         int subopciones=0;
+        
+        //INSTANCIAS
         
         //OBJETOS
         Scanner entrada = new Scanner (System.in);
@@ -40,8 +42,9 @@ public class Maintaskcollector {
         System.out.println("conectar");
         */
         
-        System.out.println("seleccione una de las siguientes opciones:\n" + "opc1\n" + "opc2\n" + "opc3\n" + "opc4\n" + "opc5\n");
+        System.out.println("menu principal taskcollector:\n" + "opc1\n" + "opc2\n" + "opc3\n" + "opc4\n" + "opc5\n");
         opciones = entrada.next();//se usa para selecionar una opcion del switch.
+        //subopciones = entrada.nextInt();
         
         switch(opciones){
             case "opc1":
@@ -63,34 +66,27 @@ public class Maintaskcollector {
                                    """);*/
                 System.out.println("submenu para VERIFICAR:");
                 System.out.println("si existe archivo...");
-                subopciones = entrada.nextInt();
                 switch(subopciones){
                     case 1:
                         System.out.println("menu para la subopcion 1:");
-                        System.out.println("la funcion \n"+"la clase \n"+"el paquete \n");
                         break;
                     default:
                         System.out.println("opcion no encontrada.");
                         break;
                 }
-                System.out.println("esta incompleto codigo de archivo");
-                subopciones = entrada.nextInt();
+                System.out.println("esta incompleto codiggo de archivo");
                 switch(subopciones){
                     case 1:
                         System.out.println("menu para la subopcion 2:");
-                        System.out.println("la funcion \n"+"el condicional \n"+"el ciclo");
-                        System.out.println("la estructura de datos");
                         break;
                     default:
                         System.out.println("opcion no encontrada.");
                         break;
                 }
                 System.out.println("a donde pertenece archivo o carpeta");
-                subopciones = entrada.nextInt();
                 switch(subopciones){
                     case 1:
                         System.out.println("menu para la subopcion 3:");
-                        System.out.println("la funcion \n"+"la clase \n"+"el paquete\n");
                         break;
                     default:
                         System.out.println("opcion no encontrada.");
@@ -98,20 +94,23 @@ public class Maintaskcollector {
                 }
                 break;    
             case "opc4":
-                System.out.println("submenu para CATEGORIAS:");
-                System.out.println("agregar categoria \n"+
-                                   "cuantas categorias hay");
-                System.out.println("a que categoria pertenece:");
-                subopciones = entrada.nextInt();
-                switch(subopciones){
-                    case 1:
-                        System.out.println("menu para la subopcion 3:");
-                        System.out.println("la clase \n"+"el paquete ");
-                    break;
+                System.out.println("menu de la opc4:");
+                System.out.println("opc1\n"+"opc2\n"+"opc3\n");
+                switch(opciones){
+                    case "subopc1":
+                        System.out.println("esta es la opc1");
+                        break;
+                    case "subopc2":
+                        System.out.println("esta es la opc2");
+                        break;
+                    case "subopc3":
+                        System.out.println("esta es la opc3");
+                        break;
                     default:
-                        System.out.println("opcion no encontrada.");
+                        System.out.println("opcion no valida");
                         break;
                 }
+                
                 break;    
             case "opc5":
                 System.out.println("submenu para CONECTAR:");
