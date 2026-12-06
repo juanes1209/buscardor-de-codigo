@@ -10,21 +10,21 @@ import java.util.Scanner;
 /**
  * este es la case donde se muestra o imprimen los los MENUS u OPCIONES del proyecto.
  * @author jcvel
- * @version 0.0.8-2
+ * @version 0.0.10
  */
 public class Maintaskcollector {
 
     /**Maintaskcollector
      * @param args the command line arguments
      */
-    
+     
     public static void main(String[] args) {
         // TODO code application logic here
         
         //VARIABLES
-        String menu="";//variable del switch inicial.
-        String opciones=" ";//variable del switch para opciones.
-        int subopciones=0;
+        int menu = 0;
+        String opciones=" ";//variable del switch principal.
+        int subopciones=0;//variable para switch de opciones.
         
         //INSTANCIAS
         
@@ -43,79 +43,77 @@ public class Maintaskcollector {
         System.out.println("conectar");
         */
         
-        System.out.println("menu principal taskcollector:\n" + "opc1\n" + "opc2\n" + "opc3\n" + "opc4\n" + "opc5\n");
+        System.out.println("seleccione una de las siguientes opciones:\n" + "opc1\n" + "opc2\n" + "opc3\n" + "opc4\n" + "opc5\n");
         opciones = entrada.next();//se usa para selecionar una opcion del switch.
-        //subopciones = entrada.nextInt();
         
         switch(opciones){
             case "opc1":
-                System.out.println("submenu para BUSCAR:");
+                System.out.println("menu para BUSCAR:");
                 System.out.println("varibles");
                 System.out.println("funciones");
                 System.out.println("clases");
+                System.out.println("regresar al menu principal");
                 break;
             case "opc2":
-                System.out.println("submenu para AGREGAR:");
-                System.out.println("clases \n"+"paquetes\n"+"proyectos");
+                System.out.println("menu para AGREGAR:");
+                System.out.println("clases \n"+"paquetes\n"+"proyectos\n"+"regresar al menu principal\n");
                 break;
             case "opc3":
                 /*System.out.println("""
                                    submenu de VERIFICAR:
-                                   si existe...
-                                   si esta incompleto...
-                                   a donde pertenece...
+                                   1 si existe...
+                                   2 si esta incompleto...
+                                   3 a donde pertenece...
+                                   -1 regresaar al menu principal
                                    """);*/
-                System.out.println("menu de la opc3:");
-                System.out.println("opc1\n"+"opc2\n"+"opc3\n");
+                System.out.println("menu para VERIFICAR:");
+                System.out.println("opc1\n"+"opc2\n"+"opc3\n"+"regresar al menu principal");
                 opciones = entrada.next();
                 switch(opciones){
                     case "subopc1":
-                        System.out.println("esta es la opc1");
                         System.out.println("menu de la subopc1");
-                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
+                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n"+"regresar al menu anterior");
                         break;
                     case "subopc2":
-                        System.out.println("esta es la opc2");
                         System.out.println("menu de la subopc2");
-                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
+                        System.out.println("la funcion\n"+"el condicional\n"+"el ciclo\n"+"regresar al menu anterior");
                         break;
                     case "subopc3":
-                        System.out.println("esta es la opc3");
                         System.out.println("menu de la subopc3");
-                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n");
+                        System.out.println("la funcion\n"+"la clase\n"+"el paquete\n"+"regresar al menu anterior");
                         break;
                     default:
-                        System.out.println("opcion no valida");
+                        System.out.println("opcion no encontrada");
                         break;
                 }
                 break;    
             case "opc4":
-                System.out.println("menu de la opc4:");
-                System.out.println("opc1\n"+"opc2\n"+"opc3\n");
+                System.out.println("menu para CATEGORIAS:");
+                System.out.println("agregar categoria\n"+"cuantas categorias hay\n"+"a que categoria pertenece\n"+"regresar al menu principal\n");
                 opciones = entrada.next();
                 switch(opciones){
                     case "subopc1":
-                        System.out.println("esta es la opc1");
+                        System.out.println("esta es la subopc1");
+                        System.out.println("regresar al menu anterior");
                         break;
                     case "subopc2":
-                        System.out.println("esta es la opc2");
+                        System.out.println("esta es la subopc2");
+                        System.out.println("regresar al menu anterior");
                         break;
                     case "subopc3":
-                        System.out.println("esta es la opc3");
                         System.out.println("menu de la subopc3");
-                        System.out.println("subopc1\n"+"subopc2\n");
+                        System.out.println("la clase\n" + "el paquete\n"+"regresar al menu anterior");
                         break;
                     default:
-                        System.out.println("opcion no valida");
+                        System.out.println("opcion no encontrada");
                         break;
-                        
                 }
-                
                 break;    
             case "opc5":
-                System.out.println("submenu para CONECTAR:");
+                System.out.println("menu para CONECTAR:");
                 System.out.println("base de datos");
                 System.out.println("a APIS");
+                System.out.println("regresar al menu principal");
                 break;    
             default:
                 System.out.println("opcion no valida, seleccione una existente");
@@ -123,9 +121,7 @@ public class Maintaskcollector {
            
         }
         
-        entrada.close();
-        
-        
+        entrada.close();//se usa para cerrar el scanner.
         
         
         
