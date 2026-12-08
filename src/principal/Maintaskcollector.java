@@ -10,7 +10,7 @@ import java.util.Scanner;
 /**
  * este es la case donde se muestra o imprimen los los MENUS u OPCIONES del proyecto.
  * @author jcvel
- * @version 0.0.10
+ * @version 0.0.12
  */
 public class Maintaskcollector {
 
@@ -43,7 +43,7 @@ public class Maintaskcollector {
         System.out.println("conectar");
         */
         
-        System.out.println("seleccione una de las siguientes opciones:\n" + "opc1\n" + "opc2\n" + "opc3\n" + "opc4\n" + "opc5\n");
+        System.out.println("seleccione una de las siguientes opciones:\n" + "BUSCAR\n" + "AGREGAR\n" + "VERIFICAR\n" + "CATEGORIAS\n" + "CONECTAR\n");
         opciones = entrada.next();//se usa para selecionar una opcion del switch.
         
         switch(opciones){
@@ -67,20 +67,20 @@ public class Maintaskcollector {
                                    -1 regresaar al menu principal
                                    """);*/
                 System.out.println("menu para VERIFICAR:");
-                System.out.println("opc1\n"+"opc2\n"+"opc3\n"+"regresar al menu principal");
+                System.out.println("a donde pertenece\n"+"si existe\n"+"esta incompleto\n"+"regresar al menu principal\n");
                 opciones = entrada.next();
                 switch(opciones){
                     case "subopc1":
-                        System.out.println("menu de la subopc1");
-                        System.out.println("subopc1\n"+"subopc2\n"+"subopc3\n"+"regresar al menu anterior");
+                        System.out.println("menu de la subopc (a donde pertenece)");
+                        System.out.println("la variable\n"+"la funcion\n"+"la clase\n"+"el paquete\n"+"regresar al menu anterior\n");
                         break;
                     case "subopc2":
-                        System.out.println("menu de la subopc2");
-                        System.out.println("la funcion\n"+"el condicional\n"+"el ciclo\n"+"regresar al menu anterior");
+                        System.out.println("menu de la subopc (si existe)");
+                        System.out.println("la funcion\n"+"la clase\n"+"el paquete\n"+"regresar al menu anterior\n");
                         break;
                     case "subopc3":
-                        System.out.println("menu de la subopc3");
-                        System.out.println("la funcion\n"+"la clase\n"+"el paquete\n"+"regresar al menu anterior");
+                        System.out.println("menu de la subopc (esta incompleto)");
+                        System.out.println("la funcion\n"+"el condicional\n"+"el ciclo\n"+"la estructura de datos\n"+"regresar al menu anterior\n");
                         break;
                     default:
                         System.out.println("opcion no encontrada");
@@ -93,15 +93,15 @@ public class Maintaskcollector {
                 opciones = entrada.next();
                 switch(opciones){
                     case "subopc1":
-                        System.out.println("esta es la subopc1");
+                        System.out.println("subopc1 (agregar categoria)");
                         System.out.println("regresar al menu anterior");
                         break;
                     case "subopc2":
-                        System.out.println("esta es la subopc2");
+                        System.out.println("subopc2 (cuantas categorias hay o existen)");
                         System.out.println("regresar al menu anterior");
                         break;
                     case "subopc3":
-                        System.out.println("menu de la subopc3");
+                        System.out.println("menu de la subopc (a que categoria pertenece)");
                         System.out.println("la clase\n" + "el paquete\n"+"regresar al menu anterior");
                         break;
                     default:
