@@ -23,7 +23,7 @@ public class Maintaskcollector {
         
         //VARIABLES
         int menu = 0;
-        String opciones;//variable del switch principal.
+        String opciones=" ";//variable del switch principal.
         int subopciones=0;//variable para switch de opciones.
         int condicion = 0;//varible para el uso del while
         
@@ -44,10 +44,11 @@ public class Maintaskcollector {
         System.out.println("conectar");
         */
         
+        while (!opciones.equals("opc0")){
+        
         System.out.println("seleccione una de las siguientes opciones:\n" + "BUSCAR\n" + "AGREGAR\n" + "VERIFICAR\n" + "CATEGORIAS\n" + "CONECTAR\n" + "SALIDA\n");
         opciones = entrada.nextLine();//se usa para selecionar una opcion del switch.
         
-        while (!opciones.equals("opc0")){
             switch(opciones){
                 case "opc1":
                     System.out.println("menu para BUSCAR:");
@@ -116,18 +117,17 @@ public class Maintaskcollector {
                     System.out.println("base de datos");
                     System.out.println("a APIS");
                     System.out.println("regresar al menu principal");
-                    break;    
+                    break;
+                case "opc0":
+                    System.out.println("Fin del programa");
+                    break;
                 default:
                     System.out.println("opcion no valida, seleccione una existente");
                     break;
 
             }
-            System.out.println(" ");//se usa para que el while no sea infinito y se puede cumplir la condicion (se deja vacio por presentacion)
-            opciones = entrada.nextLine();
-            
+
         }
-        
-        System.out.println("Fin del programa");
         
         entrada.close();//se usa para cerrar el scanner.
         
