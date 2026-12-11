@@ -10,7 +10,7 @@ import java.util.Scanner;
 /**
  * este es la case donde se muestra o imprimen los los MENUS u OPCIONES del proyecto.
  * @author jcvel
- * @version 0.0.12
+ * @version 0.0.13
  */
 public class Maintaskcollector {
 
@@ -25,6 +25,7 @@ public class Maintaskcollector {
         int menu = 0;
         String opciones=" ";//variable del switch principal.
         int subopciones=0;//variable para switch de opciones.
+        int condicion = 0;//varible para el uso del while
         
         //INSTANCIAS
         
@@ -43,7 +44,7 @@ public class Maintaskcollector {
         System.out.println("conectar");
         */
         
-        System.out.println("seleccione una de las siguientes opciones:\n" + "BUSCAR\n" + "AGREGAR\n" + "VERIFICAR\n" + "CATEGORIAS\n" + "CONECTAR\n");
+        System.out.println("seleccione una de las siguientes opciones:\n" + "BUSCAR\n" + "AGREGAR\n" + "VERIFICAR\n" + "CATEGORIAS\n" + "CONECTAR\n" + "SALIDA\n");
         opciones = entrada.next();//se usa para selecionar una opcion del switch.
         
         switch(opciones){
@@ -115,6 +116,9 @@ public class Maintaskcollector {
                 System.out.println("a APIS");
                 System.out.println("regresar al menu principal");
                 break;    
+            case "opc0":
+                System.out.println("fin del programa");
+                break;
             default:
                 System.out.println("opcion no valida, seleccione una existente");
                 break;
